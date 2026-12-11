@@ -69,7 +69,6 @@
 
     <form id="contactForm" class="mt-10 space-y-4">
       <input type="text" placeholder="Your Name" required class="w-full rounded-lg border border-white/10 bg-charcoal px-4 py-3 text-sm text-white placeholder-silver-500 focus:border-silver-300 focus:outline-none" />
-      <input type="email" placeholder="Your Email" required class="w-full rounded-lg border border-white/10 bg-charcoal px-4 py-3 text-sm text-white placeholder-silver-500 focus:border-silver-300 focus:outline-none" />
       <textarea rows="4" placeholder="Tell us about the gemstone or silver piece you're looking for..." required class="w-full rounded-lg border border-white/10 bg-charcoal px-4 py-3 text-sm text-white placeholder-silver-500 focus:border-silver-300 focus:outline-none"></textarea>
       <button type="submit" class="w-full rounded-lg bg-gradient-to-r from-silver-100 to-silver-300 py-3.5 text-sm font-semibold tracking-wide text-obsidian transition hover:opacity-95">
         Send Inquiry
@@ -90,9 +89,8 @@
     document.getElementById('contactForm').addEventListener('submit', function (e) {
       e.preventDefault();
       const name = this.querySelector('input[type="text"]').value.trim();
-      const email = this.querySelector('input[type="email"]').value.trim();
       const msg = this.querySelector('textarea').value.trim();
-      const text = `Hello Silver Palace!%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AMessage: ${encodeURIComponent(msg)}`;
+      const text = `Hello Silver Palace!%0AName: ${encodeURIComponent(name)}%0AMessage: ${encodeURIComponent(msg)}`;
       window.open(`https://wa.me/94742184601?text=${text}`, '_blank');
       document.getElementById('formStatus').textContent =
         'Redirecting you to WhatsApp (074 218 4601)...';
