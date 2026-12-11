@@ -208,8 +208,13 @@
     });
     document.getElementById('contactForm').addEventListener('submit', function (e) {
       e.preventDefault();
+      const name = this.querySelector('input[type="text"]').value.trim();
+      const email = this.querySelector('input[type="email"]').value.trim();
+      const msg = this.querySelector('textarea').value.trim();
+      const text = `Hello Silver Palace!%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AMessage: ${encodeURIComponent(msg)}`;
+      window.open(`https://wa.me/94742184601?text=${text}`, '_blank');
       document.getElementById('formStatus').textContent =
-        'Thank you for contacting Silver Palace! Our gemologist will reply soon.';
+        'Redirecting you to WhatsApp (074 218 4601)...';
       this.reset();
     });
   </script>
