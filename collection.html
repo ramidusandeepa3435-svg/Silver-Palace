@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collection — Silver Palace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0b0d12',
+            charcoal: '#141821',
+            silver: {
+              100: '#f4f6fa',
+              200: '#e2e6ee',
+              300: '#c7cdd9',
+              400: '#9aa2b1',
+              500: '#6e7787',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-obsidian text-silver-200 font-sans antialiased">
+
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-obsidian/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="index.html" class="font-serif text-2xl font-bold uppercase tracking-[0.14em] bg-gradient-to-r from-white via-silver-200 to-silver-400 bg-clip-text text-transparent">
+        Silver Palace
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-silver-400">
+        <a href="index.html" class="transition hover:text-white">Home</a>
+        <a href="collection.html" class="text-white">Collection</a>
+        <a href="about.html" class="transition hover:text-white">About</a>
+        <a href="contact.html" class="transition hover:text-white">Contact</a>
+      </nav>
+      <button id="menuBtn" aria-label="Toggle Menu" class="md:hidden rounded-lg border border-white/10 p-2 text-silver-300">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-charcoal px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm text-silver-300">
+        <a href="index.html" class="py-1 hover:text-white">Home</a>
+        <a href="collection.html" class="py-1 text-white">Collection</a>
+        <a href="about.html" class="py-1 hover:text-white">About</a>
+        <a href="contact.html" class="py-1 hover:text-white">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 py-16">
+    <div class="text-center">
+      <p class="text-xs uppercase tracking-[0.22em] text-silver-400">925 Sterling Silver &amp; Natural Gems</p>
+      <h1 class="mt-2 font-serif text-4xl font-semibold text-white sm:text-5xl">Gemstone Jewelry Collection</h1>
+      <p class="mx-auto mt-3 max-w-xl text-sm text-silver-400">
+        Each piece is handcrafted with hallmarked 925 sterling silver and authentic natural gemstones.
+      </p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="mt-10 flex flex-wrap justify-center gap-3">
+      <button onclick="filterItems('all')" class="filter-btn rounded-full border border-white/25 bg-white/10 px-5 py-2 text-xs font-medium text-white">All</button>
+      <button onclick="filterItems('rings')" class="filter-btn rounded-full border border-white/10 bg-charcoal px-5 py-2 text-xs font-medium text-silver-400 hover:text-white">Rings</button>
+      <button onclick="filterItems('pendants')" class="filter-btn rounded-full border border-white/10 bg-charcoal px-5 py-2 text-xs font-medium text-silver-400 hover:text-white">Pendants</button>
+      <button onclick="filterItems('bracelets')" class="filter-btn rounded-full border border-white/10 bg-charcoal px-5 py-2 text-xs font-medium text-silver-400 hover:text-white">Bracelets &amp; Earrings</button>
+    </div>
+
+    <!-- Catalog Grid -->
+    <div id="catalogGrid" class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="item-card group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition hover:border-white/25" data-cat="rings">
+        <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" alt="Royal Sapphire Solitaire Ring" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        </div>
+        <span class="text-xs uppercase tracking-widest text-sky-300">Ceylon Blue Sapphire</span>
+        <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Royal Sapphire Solitaire</h3>
+        <p class="mt-2 text-sm text-silver-400">Natural 1.4ct Ceylon blue sapphire in a 4-prong 925 sterling silver band.</p>
+        <p class="mt-4 text-sm font-semibold text-silver-100">LKR 48,500</p>
+      </div>
+
+      <div class="item-card group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition hover:border-white/25" data-cat="rings">
+        <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=80" alt="Moonlight Halo Ring" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        </div>
+        <span class="text-xs uppercase tracking-widest text-indigo-300">Blue Sheen Moonstone</span>
+        <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Moonlight Halo Ring</h3>
+        <p class="mt-2 text-sm text-silver-400">Cabochon-cut Sri Lankan moonstone framed in rhodium-plated sterling silver.</p>
+        <p class="mt-4 text-sm font-semibold text-silver-100">LKR 24,000</p>
+      </div>
+
+      <div class="item-card group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition hover:border-white/25" data-cat="pendants">
+        <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Emerald Drop Pendant" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        </div>
+        <span class="text-xs uppercase tracking-widest text-emerald-300">Natural Emerald</span>
+        <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Emerald Drop Pendant</h3>
+        <p class="mt-2 text-sm text-silver-400">Faceted green emerald suspended on an 18-inch Italian sterling silver chain.</p>
+        <p class="mt-4 text-sm font-semibold text-silver-100">LKR 36,000</p>
+      </div>
+
+      <div class="item-card group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition hover:border-white/25" data-cat="pendants">
+        <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="Violet Crown Pendant" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        </div>
+        <span class="text-xs uppercase tracking-widest text-purple-300">Natural Amethyst</span>
+        <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Violet Crown Pendant</h3>
+        <p class="mt-2 text-sm text-silver-400">Deep purple amethyst bezel-set in brushed 925 silver.</p>
+        <p class="mt-4 text-sm font-semibold text-silver-100">LKR 19,500</p>
+      </div>
+
+      <div class="item-card group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition hover:border-white/25" data-cat="bracelets">
+        <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Crimson Garnet Bracelet" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        </div>
+        <span class="text-xs uppercase tracking-widest text-rose-300">Natural Garnet</span>
+        <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Crimson Garnet Bracelet</h3>
+        <p class="mt-2 text-sm text-silver-400">Hand-linked sterling silver tennis bracelet with natural red garnets.</p>
+        <p class="mt-4 text-sm font-semibold text-silver-100">LKR 42,000</p>
+      </div>
+
+      <div class="item-card group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition hover:border-white/25" data-cat="bracelets">
+        <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Starlight Stud Earrings" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        </div>
+        <span class="text-xs uppercase tracking-widest text-amber-200">White Topaz</span>
+        <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Starlight Stud Earrings</h3>
+        <p class="mt-2 text-sm text-silver-400">Brilliant-cut natural white topaz studs crafted in hypoallergenic silver.</p>
+        <p class="mt-4 text-sm font-semibold text-silver-100">LKR 16,500</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/10 py-8 text-center text-xs text-silver-500">
+    <p>&copy; <span id="year"></span> Silver Palace. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    function filterItems(cat) {
+      document.querySelectorAll('.item-card').forEach((card) => {
+        card.style.display = cat === 'all' || card.dataset.cat === cat ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

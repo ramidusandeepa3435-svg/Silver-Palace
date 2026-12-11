@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silver Palace — Sterling Silver &amp; Natural Gemstones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0b0d12',
+            charcoal: '#141821',
+            silver: {
+              100: '#f4f6fa',
+              200: '#e2e6ee',
+              300: '#c7cdd9',
+              400: '#9aa2b1',
+              500: '#6e7787',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-obsidian text-silver-200 font-sans antialiased selection:bg-silver-200 selection:text-obsidian">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-obsidian/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#" class="font-serif text-2xl font-bold uppercase tracking-[0.14em] bg-gradient-to-r from-white via-silver-200 to-silver-400 bg-clip-text text-transparent">
+        Silver Palace
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-silver-400">
+        <a href="index.html" class="text-white">Home</a>
+        <a href="collection.html" class="transition hover:text-white">Collection</a>
+        <a href="about.html" class="transition hover:text-white">About</a>
+        <a href="contact.html" class="transition hover:text-white">Contact</a>
+        <a href="contact.html" class="rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-silver-100 transition hover:bg-white/15">
+          Bespoke Order
+        </a>
+      </nav>
+
+      <button id="menuBtn" aria-label="Toggle Menu" class="md:hidden rounded-lg border border-white/10 p-2 text-silver-300 hover:bg-white/5">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-charcoal px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm text-silver-300">
+        <a href="index.html" class="py-1 text-white">Home</a>
+        <a href="collection.html" class="py-1 hover:text-white">Collection</a>
+        <a href="about.html" class="py-1 hover:text-white">About</a>
+        <a href="contact.html" class="py-1 hover:text-white">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with Natural Gemstone Background -->
+    <section class="relative min-h-[82vh] flex items-center overflow-hidden px-6 py-20">
+      <img
+        src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1800&q=80"
+        alt="Natural Gemstones and Sterling Silver"
+        class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-45"
+      />
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-obsidian/70 via-obsidian/45 to-obsidian"></div>
+
+      <div class="relative z-10 mx-auto max-w-3xl text-center">
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-obsidian/60 px-4 py-1.5 text-xs uppercase tracking-[0.22em] text-silver-300 backdrop-blur-sm">
+          925 Sterling Silver &amp; Natural Gemstones
+        </span>
+        <h1 class="mt-6 font-serif text-4xl font-semibold leading-tight text-white sm:text-6xl md:text-7xl drop-shadow-lg">
+          Pure Silver. <span class="italic text-sky-200">Natural</span> Gemstones.
+        </h1>
+        <p class="mx-auto mt-6 max-w-xl text-base text-silver-300 sm:text-lg">
+          Handcrafted 925 sterling silver jewelry set with ethically sourced Ceylon sapphires, moonstones, and natural earth-born gems.
+        </p>
+        <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="#collection" class="w-full sm:w-auto rounded-md bg-gradient-to-r from-silver-100 to-silver-300 px-8 py-3.5 text-sm font-semibold tracking-wide text-obsidian shadow-lg shadow-white/10 transition hover:-translate-y-0.5 hover:shadow-white/20">
+            Explore Jewelry
+          </a>
+          <a href="#contact" class="w-full sm:w-auto rounded-md border border-white/20 bg-obsidian/60 px-8 py-3.5 text-sm font-medium tracking-wide text-silver-100 backdrop-blur-sm transition hover:bg-white/10">
+            Custom Ring Design
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection -->
+    <section id="collection" class="mx-auto max-w-6xl px-6 py-20">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.22em] text-silver-400">Earth-Born Brilliance</p>
+        <h2 class="mt-2 font-serif text-3xl font-semibold text-white sm:text-4xl">Signature Gemstone Collection</h2>
+        <p class="mx-auto mt-3 max-w-md text-sm text-silver-400">
+          Authentic 925 sterling silver paired with hand-selected natural gemstones.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-sky-300/30 hover:bg-charcoal">
+          <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" alt="Sapphire & Silver Rings" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-white">Sapphire &amp; Silver Rings</h3>
+          <p class="mt-2 text-sm leading-relaxed text-silver-400">
+            Hand-faceted natural blue sapphires and moonstones bezel-set in mirror-polished 925 sterling silver.
+          </p>
+        </div>
+
+        <div class="group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-emerald-300/30 hover:bg-charcoal">
+          <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Gemstone Pendants" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-white">Gemstone Pendants</h3>
+          <p class="mt-2 text-sm leading-relaxed text-silver-400">
+            Delicate emerald, amethyst, and garnet pendants suspended on fine Italian silver chains.
+          </p>
+        </div>
+
+        <div class="group rounded-xl border border-white/10 bg-charcoal/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-purple-300/30 hover:bg-charcoal sm:col-span-2 lg:col-span-1">
+          <div class="mb-5 h-52 overflow-hidden rounded-lg bg-obsidian">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Bespoke Bridal & Gifts" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-white">Bespoke Bridal &amp; Gifts</h3>
+          <p class="mt-2 text-sm leading-relaxed text-silver-400">
+            Custom-designed gemstone bracelets, earrings, and heirloom pieces crafted to your story.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto max-w-4xl px-6 py-16">
+      <div class="rounded-2xl border border-white/10 bg-gradient-to-b from-charcoal to-obsidian p-8 text-center sm:p-12">
+        <p class="text-xs uppercase tracking-[0.22em] text-silver-400">Our Heritage</p>
+        <h2 class="mt-2 font-serif text-3xl font-semibold text-white sm:text-4xl">About Silver Palace</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-silver-400 sm:text-base">
+          At Silver Palace, we unite traditional Sri Lankan gemological heritage with contemporary sterling silver artistry. Every stone is 100% natural, untreated where possible, and hand-set for lifelong brilliance.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mx-auto max-w-xl px-6 py-20">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.22em] text-silver-400">Bespoke Inquiries</p>
+        <h2 class="mt-2 font-serif text-3xl font-semibold text-white sm:text-4xl">Get in Touch</h2>
+        <p class="mt-2 text-sm text-silver-400">
+          Looking for a specific natural gemstone or custom silver piece? Message or call us.
+        </p>
+        <p class="mt-3 text-sm font-medium text-silver-200">
+          Call / WhatsApp: <a href="tel:+94742184601" class="text-white underline decoration-white/30 hover:decoration-white">074 218 4601</a>
+        </p>
+      </div>
+
+      <form id="contactForm" class="mt-8 space-y-4">
+        <input
+          type="text"
+          placeholder="Your Name"
+          required
+          class="w-full rounded-lg border border-white/10 bg-charcoal px-4 py-3 text-sm text-white placeholder-silver-500 focus:border-silver-300 focus:outline-none"
+        />
+        <input
+          type="email"
+          placeholder="Your Email"
+          required
+          class="w-full rounded-lg border border-white/10 bg-charcoal px-4 py-3 text-sm text-white placeholder-silver-500 focus:border-silver-300 focus:outline-none"
+        />
+        <textarea
+          rows="4"
+          placeholder="Tell us about the gemstone or jewelry piece you're looking for..."
+          required
+          class="w-full rounded-lg border border-white/10 bg-charcoal px-4 py-3 text-sm text-white placeholder-silver-500 focus:border-silver-300 focus:outline-none"
+        ></textarea>
+        <button
+          type="submit"
+          class="w-full rounded-lg bg-gradient-to-r from-silver-100 to-silver-300 py-3.5 text-sm font-semibold tracking-wide text-obsidian transition hover:opacity-95"
+        >
+          Send Inquiry
+        </button>
+        <p id="formStatus" class="min-h-[1.25rem] text-center text-sm text-silver-200"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-8 text-center text-xs text-silver-500">
+    <p>&copy; <span id="year"></span> Silver Palace. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Footer year & mobile menu
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formStatus').textContent =
+        'Thank you for contacting Silver Palace! Our gemologist will reply soon.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
